@@ -1,0 +1,169 @@
+# depslib dependency file v1.0
+1761037065 source:c:\src\src\openglportable\openglportable\main.cpp
+	<GL/glut.h>
+
+1761036817 c:\src\src\openglportable\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1761036817 c:\src\src\openglportable\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1761531191 source:c:\courses\fall 25-26\computer graphics [m]\openglportable-64bit\openglportable\main.cpp
+	<GL/glut.h>
+
+1761232548 c:\courses\fall 25-26\computer graphics [m]\openglportable-64bit\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1761232548 c:\courses\fall 25-26\computer graphics [m]\openglportable-64bit\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1780933436 source:c:\src\cppapps\openglportable-64bit\openglportable\main.cpp
+	<GL/glut.h>
+	<cmath>
+
+1780931596 c:\src\cppapps\openglportable-64bit\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1780931596 c:\src\cppapps\openglportable-64bit\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1782031293 source:c:\users\lenovo\downloads\openglportable-64bit\openglportable-64bit\openglportable\main.cpp
+	<GL/glut.h>
+	<cmath>
+
+1782009950 c:\users\lenovo\downloads\openglportable-64bit\openglportable-64bit\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1782009950 c:\users\lenovo\downloads\openglportable-64bit\openglportable-64bit\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1782213053 source:e:\study\9th sem\graphics\mid lab\flag, house, car\openglportable\main.cpp
+	<GL/glut.h>
+	<cmath>
+
+1782009950 e:\study\9th sem\graphics\mid lab\flag, house, car\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1782009950 e:\study\9th sem\graphics\mid lab\flag, house, car\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1785643593 source:e:\study\9th sem\graphics\mid lab practice\tree - copy\openglportable\main.cpp
+	<GL/glut.h>
+	<cmath>
+
+1782009950 e:\study\9th sem\graphics\mid lab practice\tree - copy\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1782009950 e:\study\9th sem\graphics\mid lab practice\tree - copy\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1787455941 source:e:\study\9th sem\graphics\final\code practice\practice lab\openglportable\main.cpp
+	<GL/glut.h>
+	<cmath>
+
+1782009950 e:\study\9th sem\graphics\final\code practice\practice lab\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1782009950 e:\study\9th sem\graphics\final\code practice\practice lab\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1787846702 source:e:\study\9th sem\graphics\final\code practice\project practice\openglportable\main.cpp
+	<GL/glut.h>
+	<cstdio>
+	<cstdlib>
+	<ctime>
+	<cstring>
+	<cmath>
+
+1782009950 e:\study\9th sem\graphics\final\code practice\project practice\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1782009950 e:\study\9th sem\graphics\final\code practice\project practice\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1788026248 source:e:\study\9th sem\graphics\final\code practice\snake game\openglportable\main.cpp
+	<GL/glut.h>
+	<cstdio>
+	<cstdlib>
+	<ctime>
+	<cstring>
+	<cmath>
+
+1782009950 e:\study\9th sem\graphics\final\code practice\snake game\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1782009950 e:\study\9th sem\graphics\final\code practice\snake game\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
